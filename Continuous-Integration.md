@@ -1,3 +1,3 @@
 We use [AppVeyor](https://ci.appveyor.com/project/richardschneider/net-ipfs-core) for continuous integration.  Whenever a commit is made to the [Github repo](https://github.com/richardschneider/net-ipfs-core) the CI is kicked off.
 
-The status of the latest build is found on the [project readme]((https://github.com/richardschneider/net-ipfs-core)).  Clicking on the link will bring up the AppVeyor project history.
+The status of the latest build is found on the [project readme](https://github.com/richardschneider/net-ipfs-core).  Clicking on the link will bring up the AppVeyor project history.
