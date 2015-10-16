@@ -4,7 +4,9 @@ The status of the [latest build](https://ci.appveyor.com/project/richardschneide
 
 ## NuGet
 
-A NuGet feed for all builds is at `https://ci.appveyor.com/nuget/net-ipfs-core-wursx0qon9ff`.  These builds are beta and are considered [prerelease](https://docs.nuget.org/create/versioninghttps://docs.nuget.org/create/versioning) by Nuget.
+A [NuGet](https://www.nuget.org) feed for all builds is at `https://ci.appveyor.com/nuget/net-ipfs-core-wursx0qon9ff`.  These builds are beta and are considered [prerelease](https://docs.nuget.org/create/versioninghttps://docs.nuget.org/create/versioning) by NuGet.
 
     nuget list -source https://ci.appveyor.com/nuget/net-ipfs-core-wursx0qon9ff 
                -prerelease -allversions
+
+When a release is made it also published to NuGet Gallery.
