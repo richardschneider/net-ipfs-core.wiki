@@ -13,5 +13,14 @@ A [NuGet](https://www.nuget.org) feed for all `IPFS.Core` builds is at `https://
     nuget list -source https://ci.appveyor.com/nuget/net-ipfs-core-wursx0qon9ff 
                -prerelease -allversions
 
-When a CI is also a release it also published to the [NuGet Gallery](https://www.nuget.org/packages/Ipfs.Core/).
+All the .Net IPFS packages can be found `https://ci.appveyor.com/nuget/richardschneider-ammjr9s00uvm`.
+
+## Releases
+
+Making a release is a as simple as creating a git tag it the correct format.  
+
+    git tag -a v2.1.0 -m "Release v2.1.0" 
+    git push --tags origin
+
+For a release, the CI also publishes to the [NuGet Gallery](https://www.nuget.org/packages/Ipfs.Core/) as well as the AppVeyor NuGet feeds.
 
