@@ -4,11 +4,11 @@ We use [AppVeyor](https://ci.appveyor.com/project/richardschneider/net-ipfs-core
 - Ipfs.Core.pdb - debugging info
 - Ipfs.Core.xml - programmer level documentation on the assembly
 
-The status of the [latest build](https://ci.appveyor.com/project/richardschneider/net-ipfs-core) is found on the [project readme](https://github.com/richardschneider/net-ipfs-core).  Clicking on the link will bring up the AppVeyor project lastest build details.
+The status of the [latest build](https://ci.appveyor.com/project/richardschneider/net-ipfs-core) is found on the [project readme](https://github.com/richardschneider/net-ipfs-core).  Clicking on the link will bring up the AppVeyor project lastest build details. 
 
 ## Quality Assurance
 
-The [unit tests](https://github.com/richardschneider/net-ipfs-core/tree/master/test) and run against the release build to confirm that the shipped package is working (or not).
+The [unit tests](https://github.com/richardschneider/net-ipfs-core/tree/master/test) and run against the release build to confirm that the shipped package is working (or not). Test details are at https://ci.appveyor.com/project/richardschneider/net-ipfs-core/build/tests.
 
 [OpenCover](https://github.com/OpenCover/opencover/wiki) is used to determine what lines have been executed and [Coveralls](https://github.com/coveralls-net/coveralls.net) is used to produce the [coverage report](https://coveralls.io/github/richardschneider/net-ipfs-core).
  
