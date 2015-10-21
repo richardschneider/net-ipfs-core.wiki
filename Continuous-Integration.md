@@ -28,4 +28,6 @@ Making a release is a as simple as creating a git tag it the correct format.
     git tag -a v2.1.0 -m "Release v2.1.0" 
     git push --tags origin
 
+Or better yet use Github's [release page](https://github.com/richardschneider/net-ipfs-core/releases).
+
 For a release, the CI also publishes to the [NuGet Gallery](https://www.nuget.org/packages/Ipfs.Core/) as well as the AppVeyor NuGet feeds.
