@@ -1,0 +1,2 @@
+- [Markdown Editor](https://marketplace.visualstudio.com/items?itemName=MadsKristensen.MarkdownEditor) - Visual Studio editor
+- [docfx](https://dotnet.github.io/docfx/) - Documentation generation
